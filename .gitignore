@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
+
+# 강의 슬라이드를 요약·분석한 참고 파일(유료 강의 내용이라 공개 저장소에 올리지 않는다)
+guide/
+
+# 로컬 비밀 값
+.env
+*.local.yml
+
+# k6 결과 원본(요약은 진행일지에 적는다)
+**/k6/results/
