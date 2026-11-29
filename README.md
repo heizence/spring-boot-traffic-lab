@@ -2,9 +2,9 @@
 
 **대용량 트래픽 시나리오 9개를 Java 21 · Spring Boot 4로 직접 구현하고, 제한된 자원에서 측정하며 개선하는 실습 저장소**
 
-**Summary** — A hands-on lab that rebuilds nine high-traffic backend scenarios (board search, waiting queue, first-come coupons, lowest-price ranking, flash sale, serverless shop, feature flags, data migration and a Kubernetes SNS) with Java 21 and Spring Boot 4.
-Every project starts from a simple baseline, finds the bottleneck with k6 load tests under fixed resource limits, and records each improvement as a numbered measurement.
-Built with Spring Data JPA, MySQL, PostgreSQL, Redis, Kafka (KRaft), Testcontainers, Prometheus and Grafana.
+**요약** — 게시판 검색, 대기열, 선착순 쿠폰, 최저가 순위, 블랙프라이데이 주문, 서버리스 쇼핑몰, 피처 플래그, 데이터 마이그레이션, 쿠버네티스 SNS까지 9개의 대용량 트래픽 시나리오를 Java 21과 Spring Boot 4로 다시 구현합니다.
+프로젝트마다 단순한 구현으로 기준선을 먼저 재고, 리소스를 제한한 환경에서 k6 부하 테스트로 병목을 찾아 개선하며, 개선할 때마다 측정 ID로 기록합니다.
+Spring Data JPA, MySQL, PostgreSQL, Redis, Kafka(KRaft), Testcontainers, Prometheus, Grafana를 사용합니다.
 
 ---
 
