@@ -206,6 +206,9 @@ README에는 "무엇인지, 어떻게 실행하는지, 더 읽을 문서는 어�
 섹션도 문서와 마찬가지로 출발점입니다. 쓸 내용이 없는 섹션은 빈칸으로 남기지 말고 지우고, 필요한 섹션은 더합니다. 섹션을 지우거나 더한 뒤에는 그 문서 안의 섹션 번호를 다시 매깁니다.
 
 ```bash
+# 처음 쓰는 PC라면 템플릿 저장소를 받아 둡니다
+git clone https://github.com/heizence/doc-templates.git ~/workplace/dev/doc-templates
+
 # 저장소 README
 cp ~/workplace/dev/doc-templates/repo/README.md ./README.md
 
