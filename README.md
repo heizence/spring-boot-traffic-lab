@@ -81,7 +81,7 @@ MySQL, PostgreSQL, Redis, Kafka, Prometheus, Grafana가 리소스 제한을 건 
 
 | 구성 요소 | 호스트 포트 |
 |---|---|
-| MySQL | 13306 |
+| MySQL | 23306 (업무용 MySQL 컨테이너와의 충돌을 피한 예외) |
 | PostgreSQL | 15432 |
 | Redis | 16379 |
 | Kafka | 19092 |
